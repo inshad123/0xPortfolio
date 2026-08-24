@@ -10,14 +10,14 @@
 ```
 
 ### `> whoami`
-**[Your Name]** — Security Researcher / Penetration Tester / Builder
+**[Mohammed Inshad]** — Security Researcher / Penetration Tester / Builder
 
 `root@portfolio:~#` *breaking things so you don't have to*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00)](https://your-site.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://linkedin.com/in/you)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=protonmail&logoColor=00FF00)](mailto:you@example.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=00FF00)](https://tryhackme.com/p/you)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF00)](https://www.linkedin.com/in/mohammed-inshad-k-i/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=protonmail&logoColor=00FF00)](mailto:inshadpkd@gmail.com)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=00FF00)](https://tryhackme.com/p/inshadpkd)
 
 </div>
 
@@ -41,20 +41,13 @@ bounty programs with scope, or my own infrastructure). See [`ETHICS.md`](./ETHIC
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/-Python-000000?style=flat-square&logo=python&logoColor=00FF00)
-![Bash](https://img.shields.io/badge/-Bash-000000?style=flat-square&logo=gnu-bash&logoColor=00FF00)
-![C](https://img.shields.io/badge/-C-000000?style=flat-square&logo=c&logoColor=00FF00)
 ![Linux](https://img.shields.io/badge/-Linux-000000?style=flat-square&logo=linux&logoColor=00FF00)
-![Docker](https://img.shields.io/badge/-Docker-000000?style=flat-square&logo=docker&logoColor=00FF00)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-000000?style=flat-square&logo=wireshark&logoColor=00FF00)
-![Burp Suite](https://img.shields.io/badge/-Burp%20Suite-000000?style=flat-square&logo=burpsuite&logoColor=00FF00)
 ![Nmap](https://img.shields.io/badge/-Nmap-000000?style=flat-square&logo=nmap&logoColor=00FF00)
 ![Metasploit](https://img.shields.io/badge/-Metasploit-000000?style=flat-square&logo=metasploit&logoColor=00FF00)
 
 </div>
 
-> Edit the badges above to match your actual toolkit — recruiters skim this
-> section first. Only list tools you can talk about in an interview.
 
 ---
 
@@ -62,8 +55,8 @@ bounty programs with scope, or my own infrastructure). See [`ETHICS.md`](./ETHIC
 
 | Status | Project | Description | Stack | Writeup |
 |:---:|---|---|---|:---:|
-| 🟢 | [Project One](./projects/project-one/) | One-line result-focused summary | `Python` `Scapy` | [Read](./projects/project-one/README.md) |
-| 🟢 | [Project Two](./projects/project-two/) | One-line result-focused summary | `Go` `Docker` | [Read](./projects/project-two/README.md) |
+| 🟡 | [Project One](./projects/project-one/) | One-line result-focused summary | `Python` `Scapy` | [Read](./projects/project-one/README.md) |
+| 🟡 | [Project Two](./projects/project-two/) | One-line result-focused summary | `Go` `Docker` | [Read](./projects/project-two/README.md) |
 | 🟡 | [Project Three](./projects/project-three/) | In progress — one-line summary | `C` | [Read](./projects/project-three/README.md) |
 
 `🟢 shipped`  `🟡 in progress`  `🔴 archived / research only`
@@ -108,7 +101,7 @@ $ gpg --recv-keys 0xYOURKEYID   # optional, for the extra-serious
 ```
 
 Open to security roles, contract pentests, and interesting problems.
-Reach me at **you@example.com** or via the badges above.
+Reach me at **inshadpkd@gmail.com** or via the badges above.
 
 <div align="center">
 
